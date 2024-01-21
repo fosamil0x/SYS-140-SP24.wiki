@@ -1,1 +1,17 @@
-This is where I intend to put notes from lectures and readings
+Luc Evans
+SYS 140
+01/21/24
+Reading Journal Week 1
+Computers use different number systems in order to operate. One of these systems is called Decimal, which is the system that people are the most familiar with. For example, we can look at the number 493. If we break this number down, digit by digit, we have 4x10^2, 9x10^1, and 3x10^0. This system uses the digits 0-9 to represent values and has a base of 10. 
+Another system is called Binary. This system only uses 0’s and 1’s and has a base of 2. For example, the binary number 0101 is 0x2^3, 1x2^2, 0x2^1, and 1x2^0. We can convert this number to decimal by adding the values of each digit together to get the number 5. Each digit in binary is called a bit. The example that I provided above of 0101 would be 4 bits because there are 4 digits to represent the number.
+Another number system is called Octal, which uses the digits 0-7 to represent numbers. Octal has a base of 8. This means that after we hit 7, the next number is 10. 10 in octal is the number 8, which checks out because 1x8^1 and 0x8^0 together equals 8. Lastly, Hexadecimal, or hex for short, uses digits from 0-9 and then letters A-F to represent numbers. Hexadecimal has a base of 16. 1 digit in hexadecimal requires the use of 4 binary digits. For example, the hexadecimal number 0x26BE1F in binary would be 0010 0110 1011 1110 0001 1111. Or, if we wanted to convert 
+1001 1010 0100 0101 into hexadecimal from binary, we would have 0x9a45. It is important to note 2 things with hexadecimal: First, 0x or 0X is a way that computers indicate that the following text is hexadecimal. Also, hex is not case sensitive. Both d and D have the same value. This may not be the case for other number systems. 
+	In addition to number systems, there are also signed and unsigned numbers. This is how computers differentiate between positive and negative numbers. A common method to represent negative numbers is called 2’s complement. This involved giving the most significant bit, or the left most bit in binary, a negative value of 1. This means that all negative numbers will start with 1. If the most significant bit (I’m going to call it MSB for the rest of this entry) isn’t 1, then it must be 0, which means the number in question is positive. The shortcut for converting a number to 2’s complement is to change every digit to its opposite (0’s to 1’s and 1’s to 0’s), and then add 1 to the result. For example, if we have the number 4 represented by 16 bits and we want it to be -4, we would start with 0000 0000 0000 0100. Then, we swap the 0’s and 1’s to get 1111 1111 1111 1011. Lastly, we add 1 to the result, leaving us with 1111 1111 1111 1100. 
+In some cases, it may be necessary to extend a number. Let’s say we want the -4 from before to be 32 bits instead of 16. In order to do that, we would add the difference to the beginning of the number. The digit we use is the sign bit for all of the bits that we add on. In this case, we would at 16 1’s to 1111 1111 1111 1100, giving us 1111 1111 1111 1111 1111 1111 1111 1100. This is now -4 represented by 32 bits. 
+
+Github: https://github.com/fosamil0x/SYS-140-SP24/wiki/Reading-Journal 
+Sources used:
+https://medium.com/coderscorner/hexadecimal-notation-c696eb32328a 
+https://medium.com/coderscorner/number-systems-decimal-binary-octal-and-hexadecimal-5e567e55ab28 
+https://medium.com/coderscorner/signed-and-unsigned-numbers-c8cdc54bff87
+https://www.youtube.com/watch?v=LpuPe81bc2w
