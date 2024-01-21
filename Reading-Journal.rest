@@ -1,6 +1,3 @@
-Luc Evans
-SYS 140
-01/21/24
 Reading Journal Week 1
 Computers use different number systems in order to operate. One of these systems is called Decimal, which is the system that people are the most familiar with. For example, we can look at the number 493. If we break this number down, digit by digit, we have 4x10^2, 9x10^1, and 3x10^0. This system uses the digits 0-9 to represent values and has a base of 10. 
 Another system is called Binary. This system only uses 0’s and 1’s and has a base of 2. For example, the binary number 0101 is 0x2^3, 1x2^2, 0x2^1, and 1x2^0. We can convert this number to decimal by adding the values of each digit together to get the number 5. Each digit in binary is called a bit. The example that I provided above of 0101 would be 4 bits because there are 4 digits to represent the number.
