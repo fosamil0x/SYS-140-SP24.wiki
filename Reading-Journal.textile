@@ -6,9 +6,25 @@ Another number system is called Octal, which uses the digits 0-7 to represent nu
 	In addition to number systems, there are also signed and unsigned numbers. This is how computers differentiate between positive and negative numbers. A common method to represent negative numbers is called 2’s complement. This involved giving the most significant bit, or the left most bit in binary, a negative value of 1. This means that all negative numbers will start with 1. If the most significant bit (I’m going to call it MSB for the rest of this entry) isn’t 1, then it must be 0, which means the number in question is positive. The shortcut for converting a number to 2’s complement is to change every digit to its opposite (0’s to 1’s and 1’s to 0’s), and then add 1 to the result. For example, if we have the number 4 represented by 16 bits and we want it to be -4, we would start with 0000 0000 0000 0100. Then, we swap the 0’s and 1’s to get 1111 1111 1111 1011. Lastly, we add 1 to the result, leaving us with 1111 1111 1111 1100. 
 In some cases, it may be necessary to extend a number. Let’s say we want the -4 from before to be 32 bits instead of 16. In order to do that, we would add the difference to the beginning of the number. The digit we use is the sign bit for all of the bits that we add on. In this case, we would at 16 1’s to 1111 1111 1111 1100, giving us 1111 1111 1111 1111 1111 1111 1111 1100. This is now -4 represented by 32 bits. 
 
-Github: https://github.com/fosamil0x/SYS-140-SP24/wiki/Reading-Journal 
 Sources used:
 https://medium.com/coderscorner/hexadecimal-notation-c696eb32328a 
 https://medium.com/coderscorner/number-systems-decimal-binary-octal-and-hexadecimal-5e567e55ab28 
 https://medium.com/coderscorner/signed-and-unsigned-numbers-c8cdc54bff87
 https://www.youtube.com/watch?v=LpuPe81bc2w
+
+Reading Journal Week 2 - Processors
+1. What are the types of cache in the processor and what do they do?
+There are three types of cache memory in a processor. They are classified as L1 cache, L2 cache, and L3 cache. L1 is cache memory that is integrated into the processor, meaning that it’s the fastest. L2 is cache that is in the processor packaging, but it isn’t a part of the processor itself. This is also called die-on cache. L3 is usually in the more powerful processors and can be located on the die of the CPU or on the motherboard. This is the slowest of the three types. 
+2. What is the difference between a CPU and a GPU? How do they process information differently?
+A CPU is a processor that acts as the brain of a computer. It is able to execute the commands and processes that make a computer work. A GPU is similar, but has a more specific purpose. GPU’s are used to process graphics on a computer. CPU’s process information by executing commands which tell the CPU what to do and with what information. GPU’s process information through a method called parallel processing, where multiple processors will do some amount of a given task. 
+3. What are three different things used to cool processors?
+Air, Liquid, and Phase Change Units are three different ways to cool processors. Air usually involves fans, liquid usually involves pumping liquid through pipes/hoses in the computer, and phase change units essentially refrigerate your computer. 
+
+Sources used: 
+https://www.intel.com/content/www/us/en/products/docs/processors/cpu-vs-gpu.html
+https://www.intel.com/content/www/us/en/products/docs/processors/what-is-a-gpu.html 
+https://www.lenovo.com/us/en/glossary/how-does-a-cpu-work/?orgRef=https%253A%252F%252Fwww.google.com%252F 
+https://www.techtarget.com/searchvirtualdesktop/definition/GPU-graphics-processing-unit#:~:text=How%20does%20a%20GPU%20work,the%20data%20it%20is%20processing. 
+https://www.intel.com/content/www/us/en/gaming/resources/cpu-cooler-liquid-cooling-vs-air-cooling.html 
+https://www.lifewire.com/ways-to-keep-your-computer-cool-2624713 
+Complete CompTIA A+ Guide to IT Hardware and Software, Seventh Edition by Cheryl A. Schmidt
