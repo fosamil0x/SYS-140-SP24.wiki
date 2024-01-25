@@ -1,6 +1,6 @@
 **Lab Journal - Creating Virtual Machines**
 
-Explanation
+Explanation``
 This lab involved creating two different virtual machines (VMs) through VMware Workstation. I was able to follow the documentation about creating a windows 10 VM, which required me to locate a folder from CYBER-SHARE in my file explorer. I was able to use that folder to make a windows 10 VM. Additionally, I had to download an ISO file to create an Ubuntu VM that used Linux. Lastly, I was able to access a remote VDI from viewportal.champlain.edu. 
 Terms
 Virtual Machine - A virtual machine is the virtualization or emulation of a computer. 
