@@ -2,11 +2,11 @@
 
 Explanation \
 This lab involved creating two different virtual machines (VMs) through VMware Workstation. I was able to follow the documentation about creating a windows 10 VM, which required me to locate a folder from CYBER-SHARE in my file explorer. I was able to use that folder to make a windows 10 VM. Additionally, I had to download an ISO file to create an Ubuntu VM that used Linux. Lastly, I was able to access a remote VDI from viewportal.champlain.edu. 
-Terms \
+ \Terms \
 Virtual Machine - A virtual machine is the virtualization or emulation of a computer. 
 .iso file - an .iso file is a copy of a disk. It is also called an iso image. 
 VDI - Virtual Desktop Infrastructure is the hosting of desktop environments on a central server. 
-Things done \
+ \Things done \
 I had to download an .iso file so that I could create a Linux VM. I did this from https://ubuntu.com/download. 
 Once I created the VM, I had to set up Ubuntu’s operating system.
 I also logged into viewportal.champlain.edu to access the student VMs. I’m hoping that we get to use some of the tools from the other VDIs. 
