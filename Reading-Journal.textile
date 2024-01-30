@@ -33,7 +33,8 @@ Lab Journal - The CPU
 
 _What must you do with data in order for a CPU to perform functions on it?_
 
-A CPU needs to fetch and decode data before performing any functions with it. 
+A CPU needs to fetch and decode data before performing any functions with it.
+ 
 Where does data go while the CPU is working on it?
 Data that is being worked with in the CPU is stored in the registers of the CPU. 
 What are flags and what are they used for?
