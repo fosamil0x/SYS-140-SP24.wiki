@@ -29,3 +29,13 @@ https://www.intel.com/content/www/us/en/gaming/resources/cpu-cooler-liquid-cooli
 https://www.lifewire.com/ways-to-keep-your-computer-cool-2624713 
 Complete CompTIA A+ Guide to IT Hardware and Software, Seventh Edition by Cheryl A. Schmidt
 
+Reading Journal Week 3 - Memory
+1. When planning an installation or upgrade, what must you determine first?
+The first step to installing or upgrading is determining compatibility. You can find and purchase the best new motherboard, CPU, GPU, memory card, or whatever you want. But, if none of these components are compatible, you cannot use any of the pieces together. 
+2. What is Windows Disk Caching?
+Disk Caching is the action of data into RAM so that it can be retrieved quickly. This avoids putting data on the hard drive, which would take longer to access. 
+3. Give an example of flash memory and why it is used instead of RAM
+Flash memory is a non volatile form of memory. This means that data stored on flash memory will not be erased when the device is shut down. Flash memory stores some of the most vital data on a device, like the operating system and instructions. One reason that this information is on flash memory instead of on RAM is because you would not want to have to go through the process of downloading your operating system every time you turned on a device. 
+
+Sources Used: Complete CompTIA A+ Guide to IT Hardware and Software, Seventh Edition (Class textbook)
+Github: https://github.com/fosamil0x/SYS-140-SP24/wiki/Reading-Journal 
