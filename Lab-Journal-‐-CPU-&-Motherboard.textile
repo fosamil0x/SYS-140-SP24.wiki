@@ -1,6 +1,6 @@
 **Lab Journal - CPU & Motherboard**
 
-Intel processor information and where it can be found
+_Intel processor information and where it can be found_
 Encryption technologies built into the CPU - Encryption information about a given Intel processor can be found in the Security and Reliability section of the spec page. 
 The types of graphic output that a CPU is capable of - I could not find any graphic output information from the specification page for [this Intel processor](https://ark.intel.com/content/www/us/en/ark/products/232592/intel-xeon-cpu-max-9480-processor-112-5m-cache-1-90-ghz.html). According to [this wikipedia article](https://en.wikipedia.org/wiki/Xeon#:~:text=Since%20most%20Intel%20Xeon%20CPUs,similarly%20named%20Intel%20Xeon%20Phi.), this is likely because Xeon processors don’t usually have an integrated GPU. However, there is graphic output information for an [i9 processor](https://ark.intel.com/content/www/us/en/ark/products/236793/intel-core-i9-processor-14900-36m-cache-up-to-5-80-ghz.html) which is in the GPU specification section of that page. 
 Integrated Audio - This information can be found in the Advanced Technologies section. 
