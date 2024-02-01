@@ -13,7 +13,6 @@ I had to download an .iso file so that I could create a Linux VM. I did this fro
 Once I created the VM, I had to set up Ubuntu’s operating system.
 I also logged into viewportal.champlain.edu to access the student VMs. I’m hoping that we get to use some of the tools from the other VDIs. 
 
-Github: https://github.com/fosamil0x/SYS-140-SP24/wiki 
 Sources Used:
 https://en.wikipedia.org/wiki/Virtual_machine
 https://www.freecodecamp.org/news/what-is-an-iso-file-explained-in-plain-english/#:~:text=An%20ISO%20file%20is%20an,of%20large%20sets%20of%20data. 
