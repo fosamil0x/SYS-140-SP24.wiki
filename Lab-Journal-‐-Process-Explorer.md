@@ -2,7 +2,7 @@
 
 _Three definitions from this lab_
 
-Thread - A thread is the basic unit that an OS will allocate resources, or in this case processing power, in order for it to do its job. 
+Thread - A thread is the basic unit that an OS will allocate resources, or in this case processing power, in order for it to do its job.
 Path - A path is where a file is stored on a computer.
 Process Monitoring - Process monitoring is the practice of seeing what your computer is doing and for what programs. 
 
