@@ -1,1 +1,20 @@
-Test
+**_Lab Journal - Volatility Lab_**
+
+_What does the program Volatility or vol.exe do?_
+Volatility is a tool that can be used to examine and extract data in your RAM.
+
+_What are images on computer disks and RAM?_
+An Image on a computer disk or RAM is an exact copy of the data or information on the memory source in question. For example, in this lab, we were given the image https://tinyurl.com/y2oer8p4. This is an exact copy of the RAM from a computer.
+
+_When discussing computer commands, what is syntax?_
+In computer commands, syntax is the input that you enter into your command line tool (CMD or Terminal). 
+
+_When discussing computer commands, what is a path?_
+In computer commands, the Path is where the file that you are working with is stored. For example, in this lab, The full path to cmd.exe is: “C:\Windows\System32\cmd.exe”.
+
+_What does it mean to extract a file?_
+Extracting a file means to decompress it. This is often done on .zip files so that you can work with the contents of the file. 
+
+_What is a memory dump?_
+A memory dump is when RAM puts all of the data in its memory into a storage device/drive. 
+
