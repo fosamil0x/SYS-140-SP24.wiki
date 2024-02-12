@@ -1,0 +1,14 @@
+**Lab Journal - RAID**
+
+_What are the two things that RAID achieves?_
+
+One of the major things that RAID allows for is Fault Tolerance, which I will explain later in this journal. Another major thing that RAID achieves is increased performance. Using a RAID system can greatly increase your read and write speeds.
+
+_What RAID configurations are used to protect data?_
+RAID 1, 5, and 10 are all used to protect data. They all have some level of fault tolerance. 
+
+_What RAID configurations improve performance?_
+RAID 0 has the greatest improvements in performance in regards to speed, but fault tolerance is something to consider as well.
+
+_What is fault tolerance?_
+Fault tolerance is the ability for a system to continue operating after a failure. In terms of RAID, fault tolerance can make the difference between being live or not when there is an error. This makes fault tolerance an important factor to consider when deciding what RAID configuration to use.
