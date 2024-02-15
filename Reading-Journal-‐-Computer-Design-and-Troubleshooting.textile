@@ -1,0 +1,15 @@
+**Reading Journal - Computer Design and Troubleshooting**
+
+_1. What are POST Codes?_
+POST Codes are a way to check the hardware of a computer to make sure that things are working properly. If they are not, you will receive an error in the form of a displayed numeric code or a series of audible beeps. The duration of these beeps may be different from one computer to another, so it is important to keep track of what you hear and what you are working with. 
+
+_2. What is the BIOS?_
+BIOS, or the basic input/output system, is a chip that has software that serves the purpose of locating the OS, POST, and important hardware configuration parameters. 
+
+_3. What is the difference between a thin client and a desktop workstation (thick client)?_
+A thin client is virtualized, meaning that it is not a physical workstation. For example, virtual machines are considered thin clients. A desktop workstation is a physical machine, making it a thick client. 
+
+_3. What are some important factors when choosing a power supply?_
+Some important factors when considering a power supply include the size, power output, power requirements, and efficiency. Other factors include number and type of cables, form factor, volume (how loud), MTBF, and warranties.  
+
+Sources Used: Complete CompTIA A+ Guide to IT Hardware and Software, Seventh Edition (Class textbook)
