@@ -1,0 +1,8 @@
+_When selecting a CPU, what are 2 specifications that might prevent compatibility with software?_
+Two specifications that might prevent CPU compatibility with software are the instructions that the CPU has for booting and what buses are used. 
+
+_Name 2 factors that might limit which Graphics Card (GPU) you might select?_
+Two factors that might limit what GPU someone buys are cost and size. The GPU needs to be affordable for whoever is buying it, and it needs to fit in their PC Case. 
+
+_When selecting a case, name 3 factors to consider?_
+Three factors to consider with a case are size, cost, and slots. You need to determine how small/big of a computer you want to have. Additionally, it needs to be big enough internally to store everything. Cost is also a factor, as you can't spend all of your money on the case. Lastly, it needs to be able to safely hold everything in place internally. This means having the correct amount and type of slots for all of the components of your computer. 
