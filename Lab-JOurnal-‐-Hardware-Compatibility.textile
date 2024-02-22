@@ -1,0 +1,10 @@
+What are case form factors and what are some examples of them?
+Case Form Factors are simply the type of case that hardware fits in. Some examples include ATX and ITX. Both form factors come in several size options. 
+What is a socket for a CPU and list some examples.
+The socket is what determines a CPU’s compatibility with a motherboard. It is the physical place where they connect. Some examples include PGA, BGA, and LGA. 
+What is a heat sink?
+A heat sink is a device or piece of equipment that is used to pull heat away from certain components. They can be applied on some computer components using a heat paste to keep them in place and maximize their effectiveness. 
+With respect to computers, what is a chassis?
+A chassis is the physical structure that holds a computer together. It is essentially a case for all of the components of a computer. 
+When building a computer, why is electrical power considered and how is it measured?
+Power is an important factor when building a computer because there needs to be enough power to efficiently provide energy for the components of a computer. Otherwise, it simply wouldn't work. Power for computers and power requirements of computer parts are typically measured in watts (W). 
