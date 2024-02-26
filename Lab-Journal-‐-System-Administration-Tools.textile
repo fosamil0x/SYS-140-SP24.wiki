@@ -1,0 +1,25 @@
+*Journal Entry - System Administration Tools #1*
+
+_psinfo_
+psinfo is a command line tool that is used to gather information about your computer. It displays information such as uptime, your OS version, physical memory, and more. 
+
+_pslist_
+pslist is used to see what processes are currently running on your system. This is useful when combined with commands that create a text document of all running processes at a given time. 
+
+_du_
+du, or Disk Usage, is used to view information about your disk or the directory that you are in. I was able to find how many files my VM had, how many directories, and the size of the disk. 
+
+_hex2dec_
+hex2dec is a hexadecimal to decimal conversion tool. It is able to convert numbers 0-9 and letters A-F. It also can convert decimal numbers to hexadecimal characters.
+
+_whois_
+whois is a tool that helps you find information about a domain. It quickly gathers the registrant, administrative contact, technical contact, and name servers. 
+
+_psloglist_
+psloglist is a tool that allows you to view logs from your local computer. Various commands can be used with psloglist to gather more information about other systems. 
+
+_tcpvcon_
+tcpvcon is a tool that allows you to view connected TCP endpoints to your computer. It can be combined with other commands to view all tcp connections, even if they are not actively connected.
+
+_regedit_
+regedit can be used to edit the registry of your computer. This tool has a lot of capabilities, meaning that it can cause extreme problems with your computer if not used properly. 
