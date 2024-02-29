@@ -1,0 +1,5 @@
+_How could Task Scheduler be used maliciously?_
+Considering that it allows you to run certain things at a specified time, I imagine Task Scheduler could be used in a ransomware attack. A threat actor could restrict access of other users so they cannot open Task Scheduler, and then schedule a task that runs a malicious script. 
+
+_How might Event Viewer be used when investigating a security incident?_
+Event Viewer could put an investigator on a breadcrumb trail that spells out what happened during an attack. Filters in the application could be combined to see who did what and when they did it. 
