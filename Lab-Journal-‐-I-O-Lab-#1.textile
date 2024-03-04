@@ -1,0 +1,11 @@
+*Define or explain the following:*
+
+_Performance Monitor_ - This is a windows tool that allows users to see information about the processes and functions of their computer. Users can specify filters to look for, as well as run a report on the performance of their computer.
+ 
+_Interrupt Requests_ - An interrupt request is when something in a computer has something that requires attention. This could be an application, an external device, or anything in between. I/O systems use interrupts to alert a system when there is some sort of input.
+
+_I/O Port_ - This is a physical place on a computer where a device is plugged in. This could be USB, HDMI, USB-C, or just about any other cable that is used to send or receive something from a computer. 
+
+_What are counters used for?_ - Counters are used to determine what processes are happening and how long they take. This may be useful for troubleshooting performance issues on a device. 
+
+_What is a Data Collector Set and how might it be used?_ - A Data Collector Set is a group of performance monitors that can see how your system is functioning. This could be used to gather information about the networking, memory, storage, and processes that are occurring on your computer. 
