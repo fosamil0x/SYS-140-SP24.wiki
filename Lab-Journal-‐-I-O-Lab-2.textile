@@ -1,0 +1,9 @@
+*Explain how the following tools may be useful for troubleshooting*
+
+_Iotop_ - Iotop is helpful for determining whether or not your disk is struggling with read or write speeds. It gives you total disk read and write speeds, as well as the current disk read and write speeds.
+ 
+_Ioping_ - This is very similar to pinging to troubleshoot network performance, except it pings to monitor I/O. This even works within specific directories. This is a good way to figure out how much latency there is, which can impact I/O performance. 
+
+_Iostat_ - This is a useful tool for monitoring statistics regarding input and output in specific devices and partitions. It allows you to see the partitions on your device, as well as how well they are working. 
+
+_Sysbench_ - Counters are used to determine what processes are happening and how long they take. This may be useful for troubleshooting performance issues on a deviceThis is a good tool for testing I/O performance for RAM specifically. It is important to be able to monitor both your hard drive and RAM when looking for I/O issues. Sysbench enables users to monitor things like latency in RAM. 
