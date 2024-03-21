@@ -1,0 +1,29 @@
+*Explain the columns from TCPView:*
+
+_Process Name_: This is the title of a specific program that is generating activity. Even if you don’t have any other applications open, several things will appear here.
+
+_Process ID or PID_: This is the number associated with the process that is running.
+
+_Protocol_: This column specifies the protocol that is happening. In TCPView, this will only show transport protocols (TCP, UDP). 
+
+_State_: This shows the stage that a given process is in. This could be listened to, established, or closed. 
+
+_Local Address_: This is the host’s IP address. 
+
+_Local Port_: this is the network port on the host that a process is receiving and sending from. 
+
+_Remote Address_: This is the destination IP address that a process is connected to. 
+
+_Remote Port_: This is the destination port that a process is receiving and sending from. 
+
+_Create Time_: This is the time that a process was first created. 
+
+_Module Name_: This is the name of the extension that is running from a program. This module has a specific function. 
+
+_Sent packets_: This is the amount of packets that have gone from local to remote.
+
+_Recv Packets_: This is the amount of packets that have gone from remote to local. 
+
+_Sent Bytes_: This is the amount of data that has gone from local to remote in bytes.
+
+_Recv Bytes_: This is the amount of data that has gone from remote to local in bytes.
