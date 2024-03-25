@@ -1,0 +1,8 @@
+_What are cmdlets and how are they named?_
+Cmdlets are commands that can be used in Powershell for scripting. They are the basis of what allows things to function on Powershell. They are named based on what they do. For example, Get-Date is named Get-Date because it gets the current time and date and displays it in Powershell. 
+
+_When you create a Powershell script, what is its extension and what type of basic file format is it?_
+A powershell script has a file extension of “.ps1” (without the “”). It is basically a text document that the computer knows to run as a script. 
+
+_What does adding variables do in a script?_
+Variables are used making a script more useful. Rather than rewriting the script to run against a new specified target every single time you use it, variables allow you to specify a target when you are about to run the script. 
