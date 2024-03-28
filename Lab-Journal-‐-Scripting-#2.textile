@@ -1,0 +1,11 @@
+_What extension does a bash script use and what extension does a python script use?_
+Bash scripts have the file extension “.sh”, while python scripts have the files extension “.py” (without quotes).
+
+_What does a bash script start with?_
+Bash scripts start with “#!/bin/bash” (without quotes).
+ 
+_In python, words after the # symbol are used for what?_
+In python, words after # are used to describe what a given line or chunk of code does. This text is not used in the code by the computer, only by the person viewing it to see what is happening.
+
+_Why is it necessary to include python3 before the script name when running a python script but not a bash script?_
+Linux does not use python by default. Writing “python3” before the script name is how your VM knows to execute a given script as a python script. The reason it does not need to do this for bash is because the computer automatically assumes that a script is in bash.
