@@ -1,0 +1,11 @@
+_What is 'make' in Linux?_
+In Linux, the command ‘make’ is used to compile files in a way that allows them to become an executable. This lab involved using ‘make’ for the purpose of compiling config files so that we could run Vim.
+
+_Why is it helpful for the source code of programs to be available?_
+Source code being available allows it to be improved. Giving people the ability to tinker with code allows it to become more efficient or serve different purposes. This means that open source code can be a game changer in computing/Linux. 
+
+_What is source code?_
+Source code is the code that a program or file is composed of. In this case, we worked with what is called open source code because it is free to use, change, and distribute. 
+
+_What is a binary?_
+Binary is a data representation method that computers use. Computers use binary to read, write, and execute files. 
