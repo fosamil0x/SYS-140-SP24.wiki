@@ -1,0 +1,8 @@
+_What permission protects the confidentiality of a file?_
+Read permissions are the permission that pertains most to the confidentiality of a file. This permission specifies what users are allowed to view (or read) the contents of a file.
+ 
+_What permission protects the integrity of a file?_
+Write permissions are the permission that pertains most to the integrity of a file. This permission specifies what users are able to edit and save (or write) contents in a file. 
+
+_How might system availability be affected if users are not prevented from running scripts and commands?_
+Users might change the read or write permissions of a file, which could make files available to the wrong people or unavailable to the right people. Because of this, it is important to have policies in place and rules set that prevent users from running any code they want. 
