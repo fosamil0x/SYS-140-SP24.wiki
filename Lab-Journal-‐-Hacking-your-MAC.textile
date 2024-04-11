@@ -1,0 +1,8 @@
+_What numerical system is used to identify MAC addresses?_
+MAC addresses are shown in hexadecimal. 
+
+_Can a MAC address stored in ROM be modified? Why or why not?_
+Sort of. Using macchanger on a Linux machine, you are able to spoof your MAC address on a specified network adapter. The reason you can’t completely change it is because there is no way to write data to read only memory. Additionally, MAC addresses are hard coded into a device.
+  
+_If a bad actor were to exploit a network by changing their MAC, what other information might reveal their identity?_
+One way to identify someone is by the traffic they are creating. For example, a packet sniffer might help you figure out who is connecting to what. This may help you narrow down who somebody is. 
